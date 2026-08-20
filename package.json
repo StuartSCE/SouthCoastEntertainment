@@ -1,0 +1,13 @@
+{
+  "name": "south-coast-entertainment-hq",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted booking, CRM, events, invoicing and payments system for South Coast Entertainment.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "engines": {"node": ">=18"},
+  "dependencies": {"express": "^4.21.2"}
+}

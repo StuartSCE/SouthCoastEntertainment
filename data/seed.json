@@ -1,0 +1,49 @@
+{
+  "meta":{"schema":1,"next":{"client":5,"enquiry":5,"event":6,"invoice":6,"supplier":4,"task":5}},
+  "settings":{"businessName":"South Coast Entertainment","tagline":"Event bookings, without the admin headache","currency":"GBP","vatRate":0,"depositPercent":25,"invoicePrefix":"SCE","invoiceNext":1006,"email":"","phone":"","address":"Hampshire & surrounding areas","bankDetails":"Add your bank details in Settings","terms":"Booking is secured once the agreed deposit is received. Final balance is due 14 days before the event unless agreed otherwise.","accent":"#d6e51d"},
+  "packages":[
+    {"id":"pkg-basic","name":"Basic Package","description":"Small & subtle DJ setup","price":395,"active":true},
+    {"id":"pkg-standard","name":"Standard Package","description":"Most popular full DJ package","price":595,"active":true},
+    {"id":"pkg-full","name":"The Full Monty","description":"For those who like a party","price":795,"active":true},
+    {"id":"extra-pod","name":"Photo Selfie Pod","description":"Interactive photo booth hire","price":295,"active":true},
+    {"id":"extra-wall","name":"Flower Wall","description":"White or pink flower wall backdrop","price":175,"active":true},
+    {"id":"extra-love","name":"4ft LOVE Letters","description":"Colour-changing illuminated LOVE letters","price":250,"active":true}
+  ],
+  "clients":[
+    {"id":1,"name":"Emma & Jack Carter","company":"","email":"emma@example.com","phone":"07700 900101","address":"Portsmouth","notes":"Wedding couple. Likes 90s / 00s dance.","created":"2026-08-01"},
+    {"id":2,"name":"Liam Morgan","company":"Bluebird Events Ltd","email":"liam@example.com","phone":"07700 900102","address":"Southampton","notes":"Corporate contact.","created":"2026-08-02"},
+    {"id":3,"name":"Sophie Hall","company":"","email":"sophie@example.com","phone":"07700 900103","address":"Fareham","notes":"Birthday enquiry.","created":"2026-08-03"},
+    {"id":4,"name":"Harbour View Hotel","company":"Harbour View Hotel","email":"events@example.com","phone":"023 8000 1000","address":"Hampshire","notes":"Repeat venue contact.","created":"2026-08-04"}
+  ],
+  "enquiries":[
+    {"id":1,"clientId":3,"date":"2026-08-19","eventDate":"2026-10-17","type":"Birthday","venue":"Fareham Social Club","packageId":"pkg-standard","value":595,"status":"New","source":"Website","message":"40th birthday, around 80 guests.","nextAction":"Call tomorrow"},
+    {"id":2,"clientId":2,"date":"2026-08-18","eventDate":"2026-12-11","type":"Corporate","venue":"Southampton","packageId":"pkg-full","value":1045,"status":"Quoted","source":"Referral","message":"Christmas event, wants selfie pod too.","nextAction":"Chase quote Friday"},
+    {"id":3,"clientId":4,"date":"2026-08-17","eventDate":"2026-11-28","type":"Wedding","venue":"Harbour View Hotel","packageId":"pkg-standard","value":770,"status":"Contacted","source":"Repeat Client","message":"Resident wedding booking plus flower wall.","nextAction":"Awaiting timings"},
+    {"id":4,"clientId":1,"date":"2026-07-31","eventDate":"2026-09-12","type":"Wedding","venue":"The Old Mill Barn","packageId":"pkg-full","value":1045,"status":"Won","source":"Website","message":"DJ + LOVE letters.","nextAction":""}
+  ],
+  "events":[
+    {"id":1,"clientId":1,"title":"Carter Wedding","type":"Wedding","date":"2026-09-12","start":"18:00","finish":"00:00","venue":"The Old Mill Barn","address":"Hampshire","packageId":"pkg-full","extras":["extra-love"],"status":"Confirmed","total":1045,"deposit":261.25,"paid":261.25,"contractStatus":"Accepted","notes":"First dance supplied by client. Setup from 16:30.","supplierIds":[]},
+    {"id":2,"clientId":4,"title":"Harbour View Wedding","type":"Wedding","date":"2026-11-28","start":"19:00","finish":"00:00","venue":"Harbour View Hotel","address":"Hampshire","packageId":"pkg-standard","extras":["extra-wall"],"status":"Provisional","total":770,"deposit":192.5,"paid":0,"contractStatus":"Sent","notes":"Final timings TBC.","supplierIds":[]},
+    {"id":3,"clientId":2,"title":"Bluebird Christmas Party","type":"Corporate","date":"2026-12-11","start":"19:00","finish":"01:00","venue":"Southampton","address":"Southampton","packageId":"pkg-full","extras":["extra-pod"],"status":"Provisional","total":1090,"deposit":272.5,"paid":0,"contractStatus":"Draft","notes":"Approx 180 guests.","supplierIds":[1]},
+    {"id":4,"clientId":4,"title":"New Year's Eve","type":"Club DJ","date":"2026-12-31","start":"20:00","finish":"01:00","venue":"Harbour View Hotel","address":"Hampshire","packageId":"pkg-full","extras":[],"status":"Confirmed","total":895,"deposit":223.75,"paid":895,"contractStatus":"Accepted","notes":"Repeat booking.","supplierIds":[]},
+    {"id":5,"clientId":4,"title":"Summer Wedding","type":"Wedding","date":"2027-06-05","start":"18:30","finish":"00:30","venue":"Harbour View Hotel","address":"Hampshire","packageId":"pkg-standard","extras":["extra-pod"],"status":"Confirmed","total":890,"deposit":222.5,"paid":222.5,"contractStatus":"Accepted","notes":"Early booking.","supplierIds":[]}
+  ],
+  "invoices":[
+    {"id":1,"number":"SCE-1001","eventId":1,"clientId":1,"type":"Deposit","issueDate":"2026-08-01","dueDate":"2026-08-08","amount":261.25,"paid":261.25,"status":"Paid"},
+    {"id":2,"number":"SCE-1002","eventId":1,"clientId":1,"type":"Balance","issueDate":"2026-08-01","dueDate":"2026-08-29","amount":783.75,"paid":0,"status":"Sent"},
+    {"id":3,"number":"SCE-1003","eventId":2,"clientId":4,"type":"Deposit","issueDate":"2026-08-10","dueDate":"2026-08-17","amount":192.5,"paid":0,"status":"Overdue"},
+    {"id":4,"number":"SCE-1004","eventId":4,"clientId":4,"type":"Full","issueDate":"2026-07-01","dueDate":"2026-12-17","amount":895,"paid":895,"status":"Paid"},
+    {"id":5,"number":"SCE-1005","eventId":5,"clientId":4,"type":"Deposit","issueDate":"2026-08-12","dueDate":"2026-08-19","amount":222.5,"paid":222.5,"status":"Paid"}
+  ],
+  "suppliers":[
+    {"id":1,"name":"Amy Reed","business":"FlashPod Hire","role":"Photo Booth Operator","email":"amy@example.com","phone":"07700 900201","defaultFee":170,"notes":"Preferred pod operator."},
+    {"id":2,"name":"Dan Price","business":"DP Events","role":"Cover DJ","email":"dan@example.com","phone":"07700 900202","defaultFee":250,"notes":"Available most weekends."},
+    {"id":3,"name":"Maya Lewis","business":"ML Sax","role":"Saxophonist","email":"maya@example.com","phone":"07700 900203","defaultFee":300,"notes":"Wedding add-on."}
+  ],
+  "tasks":[
+    {"id":1,"title":"Chase Bluebird Christmas quote","due":"2026-08-21","type":"Follow-up","done":false,"linkedType":"enquiry","linkedId":2},
+    {"id":2,"title":"Confirm Harbour View timings","due":"2026-08-24","type":"Client","done":false,"linkedType":"event","linkedId":2},
+    {"id":3,"title":"Send Carter balance reminder","due":"2026-08-29","type":"Payment","done":false,"linkedType":"invoice","linkedId":2},
+    {"id":4,"title":"Check PAT / PLI documents","due":"2026-09-01","type":"Admin","done":false,"linkedType":"","linkedId":null}
+  ]
+}
